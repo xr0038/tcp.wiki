@@ -1,4 +1,6 @@
 # Functions
+Followings are the functions available in `tcp::server` and `tcp::client`.
+
 
 ## read
 Read up to `n` bytes and store in `buf`, returning the size of data in bytes.
